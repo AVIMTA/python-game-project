@@ -66,6 +66,6 @@ alien_invasion/
 
 ## 🙏 Credits & Acknowledgements
 This game is a personal project created by Avimta Likhitkar.\
-Inspired by classic arcade shooters and the "Python Crash Course" book by Eric Matthes.
+Inspired by classic arcade shooters and the "Python Crash Course" book by Eric Matthes
 
 ### Have fun defending the galaxy! 🌌
